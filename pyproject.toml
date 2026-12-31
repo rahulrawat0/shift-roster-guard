@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shift-roster-guard"
+version = "0.1.0"
+description = "Validate a shift roster CSV: overlaps, short rest, consecutive days, long shifts, weekly hours and coverage."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["roster", "shift-scheduling", "wfm", "workforce-management", "csv", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Scheduling",
+]
+
+[project.scripts]
+shift-roster-guard = "shift_roster_guard.cli:main"
+srg = "shift_roster_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
